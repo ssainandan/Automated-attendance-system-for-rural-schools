@@ -1,0 +1,6 @@
+streamlit==1.25.0
+pandas
+numpy
+face_recognition
+Pillow==9.5.0
+openpyxl
